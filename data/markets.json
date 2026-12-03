@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-03",
     "description": "Housing market dashboard data ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â NYC suburban markets for home purchase research",
     "owner_context": {
       "net_proceeds": 730000,
@@ -18,7 +18,7 @@
     }
   },
   "mortgage_rates": {
-    "as_of": "2026-11-25",
+    "as_of": "2026-12-03",
     "source": "Freddie Mac PMMS / daily quotes",
     "rate_driver": "(auto-updated by refresh.ps1)",
     "rates": {
