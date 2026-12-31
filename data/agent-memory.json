@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0",
     "created": "2026-06-02",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-31",
     "description": "Agent memory â€” persists buyer preferences, market signals, and learning across weekly runs"
   },
   "buyer_profile": {
@@ -272,6 +272,12 @@
       "date": "2026-12-24",
       "rate_30yr": 0.07150000000000001,
       "rate_15yr": 0.0655,
+      "driver": "(auto-updated by refresh.ps1)"
+    },
+    {
+      "date": "2026-12-31",
+      "rate_30yr": 0.0721,
+      "rate_15yr": 0.0659,
       "driver": "(auto-updated by refresh.ps1)"
     }
   ],
